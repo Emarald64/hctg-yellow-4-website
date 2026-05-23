@@ -1,0 +1,50 @@
+html{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#hctg-logo{
+    display: inline;
+    filter:invert(100%);
+    height: 2ch;
+    padding-right: 20px;
+}
+
+/* #members{
+    border-radius: 20px;
+    border: 10px solid black;
+    background-color: goldenrod;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+} */
+
+#images{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 40px;
+    gap: 10px;
+}
+
+.img_card{
+    height:350px;
+    background-color: lightgoldenrodyellow;
+    border-radius: 20px;
+    padding:20px;
+    transition-duration: .5s;
+    > *{
+        height: 300px;
+    }
+    > p{
+        text-align: center;
+    }
+}
+
+.img_card:hover{
+        /* background-color: red; */
+        transform: scale(110%);
+    }
+
+h1{
+    color:goldenrod;
+}
